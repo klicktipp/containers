@@ -12,7 +12,7 @@ ARG IMAGE_SOURCE="https://github.com/klicktipp/containers"
 RUN curl --fail --silent --show-error --location --output /tmp/kubectl "https://dl.k8s.io/release/${KUBECTL_VERSION}/bin/linux/${TARGETARCH}/kubectl" \
     && chmod 0755 /tmp/kubectl
 
-FROM alpine:3.24
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 ARG IMAGE_DESCRIPTION
 ARG IMAGE_AUTHORS
